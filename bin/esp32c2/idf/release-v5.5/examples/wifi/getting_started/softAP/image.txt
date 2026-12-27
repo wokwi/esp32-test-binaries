@@ -1,1 +1,1 @@
-espressif/idf@sha256:91cc06dbb1e15036e82ec5dc44d5b7a869c23c250cf4906b8f1810ce0fc2d04a
+espressif/idf@sha256:94a9dc3a7828901cd88b9619cb02c00afbde2bdc18fac0d19729de19f9e28fe9
